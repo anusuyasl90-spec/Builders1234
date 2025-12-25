@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Page</title>
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+            box-sizing: border-box;
+        }
+        body{
+           
+            font-family:'sans-serif';
+        }
+        header{
+            background-color: #05496B;
+        }
+        .logo img{
+            width:80px;
+            margin-left: 20px;
+            border-radius: 50px;
+        }
+        nav{
+            text-decoration: none;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            
+        }
+        nav a{
+            text-decoration: none;
+            color: rgb(248, 244, 244);
+            margin-top:30px;
+            font-size: 20px;
+            gap:10px;
+
+        }
+        .btn{
+            color:white;
+            font-size: 20px;
+            margin-top: 30px;
+        }
+        /* HERO */
+/* Hero Section */
+.hero {
+    height: 300px;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('pic11.png'); /* Replace with skyscraper bg */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 { font-size: 2.5rem; font-weight: bold; }
+.hero h2 { font-size: 3rem; margin-top: 10px; }
+
+/* Main Container */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Project Card Layout */
+.project-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.image-gallery {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+    padding: 15px;
+}
+
+.sub-images {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.image-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.main-image {
+    height: 400px;
+}
+
+.sub-images img {
+    height: 195px;
+}
+
+/* Footer of Card */
+.project-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px 25px;
+}
+
+.text-group h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.text-group p {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.status-badge {
+    background: #e8e8e8;
+    padding: 6px 15px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #444;
+}
+
+.dot {
+    color: #2e7d32; /* Green dot for Ongoing */
+    margin-right: 5px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .image-gallery {
+        grid-template-columns: 1fr;
+    }
+    .sub-images {
+        flex-direction: row;
+    }
+    .sub-images img {
+        height: 150px;
+    }
+}
+.footer {
+            background-color: #074c65; /* Dark teal background from the image */
+            color: #ffffff;
+            padding: 50px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        /* Logo Section */
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1.5;
+        }
+
+        .footer-brand img {
+            width: 45px;
+            height: 45px;
+            background: white;
+            border-radius: 50%;
+            padding: 5px;
+        }
+
+        .footer-brand h2 {
+            font-size: 30px;
+            margin: 0;
+            font-weight: 700;
+        }
+
+        /* Columns */
+        .footer-column {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .footer-column h4 {
+            font-size: 28px;
+            margin-bottom: 25px;
+            font-weight: 700;
+            margin-top: 0;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 15px;
+            font-size: 25px;
+            color: #d1d1d1;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .footer-column ul li:hover {
+            color: #ffffff;
+        }
+
+        /* Contact Section Specifics */
+        .contact-info {
+            flex: 1.5;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+            line-height: 1.4;
+            font-size: 25px;
+            color: #d1d1d1;
+        }
+
+        .icon {
+            font-size: 28px;
+            min-width: 20px;
+        }
+
+        /* Responsive for mobile */
+        @media (max-width: 768px) {
+            .footer {
+                flex-direction: column;
+                gap: 40px;
+                padding: 40px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+        <div class="logo"><img src="pic1.png" alt="" width="100"> </div>
+        
+            <a href="Home.html">Home</a>
+            <a href="Projects.html">Projects</a>
+            <a href="Career.html">Career</a>
+            <a href="About us.html">About us</a>
+            <a href="Contact us.html">Contact us</a>
+            <div class="btn"><a href="Login.html"> Login</a>/ <a href="Signup.html"> Signup</a></div>
+        </nav>   
+    </header>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Our Projects</h1>
+            <h2>Luxury Properties</h2>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="project-card">
+            <div class="image-gallery">
+                <div class="main-image">
+                    <img src="pic20 (1).jpg" alt="High Rise Main">
+                </div>
+                <div class="sub-images">
+                    <img src="pic20 (2).jpg" alt="High Rise Detail 1">
+                    <img src="pic20.jpg" alt="High Rise Detail 2">
+                </div>
+            </div>
+            <div class="project-footer">
+                <div class="text-group">
+                    <h3>Perungudi</h3>
+                    <p><i class="fa-solid fa-building"></i> Stilt + 16 Floors &nbsp;&nbsp; 2,00,000 Sq.ft</p>
+                </div>
+                <div class="status-badge">
+                    <span class="dot">●</span> Ongoing
+                </div>
+            </div>
+        </section>
+
+        <section class="project-card">
+            <div class="image-gallery">
+                <div class="main-image">
+                    <img src="pic21.jpg" alt="Villa Main">
+                </div>
+                <div class="sub-images">
+                    <img src="pic21(1).jpg" alt="Villa Detail 1">
+                    <img src="pic21(2).jpg" alt="Villa Detail 2">
+                </div>
+            </div>
+            <div class="project-footer">
+                <div class="text-group">
+                    <h3>Perungudi</h3>
+                    <p><i class="fa-solid fa-building"></i> Stilt + 1 Floors &nbsp;&nbsp; 40,000 Sq.ft</p>
+                </div>
+                <div class="status-badge">
+                    <span class="dot">●</span> Ongoing
+                </div>
+            </div>
+        </section>
+<section class="project-card">
+            <div class="image-gallery">
+                <div class="main-image">
+                    <img src="pic22.jpg" alt="Villa Main">
+                </div>
+                <div class="sub-images">
+                    <img src="pic22(1).jpg" alt="Villa Detail 1">
+                    <img src="pic22(2).jpg" alt="Villa Detail 2">
+                </div>
+            </div>
+            <div class="project-footer">
+                <div class="text-group">
+                    <h3>Perungudi</h3>
+                    <p><i class="fa-solid fa-building"></i> Stilt + 1 Floors &nbsp;&nbsp; 40,000 Sq.ft</p>
+                </div>
+                <div class="status-badge">
+                    <span class="dot">●</span> Ongoing
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <div class="footer-brand">
+            <img src="pic1.png" alt="Logo">
+            <h2>Magizh Builders</h2>
+        </div>
+
+        <div class="footer-column">
+            <h4>Pricing</h4>
+            <ul>
+                <li>About</li>
+                <li>Add Properties</li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Legal</h4>
+            <ul>
+                <li>Privacy Policy</li>
+                <li>Licence aggrement</li>
+                <li>Terms of use</li>
+                <li>Cookie Policy</li>
+            </ul>
+        </div>
+
+        <div class="footer-column contact-info">
+            <h4>Get In Touch</h4>
+            <div class="contact-item">
+                <span class="icon">📍</span>
+                <span>39, Kodambakkam Road,<br> 
+                      Ethirj Nagar, West mambalam,<br> 
+                      Chennai - 600033, Tamilnadu,<br> 
+                      India.</span>
+            </div>
+            <div class="contact-item">
+                <span class="icon">📞</span>
+                <span>+91 123 456 789</span>
+            </div>
+            <div class="contact-item">
+                <span class="icon">✉️</span>
+                <span>Info@magizhbuilders.com</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

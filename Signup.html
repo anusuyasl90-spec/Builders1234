@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up - Magizh Builders</title>
+    <style>
+    /* Core Layout Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-page {
+    width: 100%;
+    max-width: 1100px;
+    padding: 40px;
+}
+
+.auth-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Illustration Styling */
+.illustration-side {
+    flex: 1.2;
+    position: relative;
+    text-align: center;
+}
+
+.brand-logo {
+    position: absolute;
+    top: -50px;
+    left: 0;
+}
+
+.brand-logo img {
+    height: 35px;
+}
+
+.image-wrapper img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Form Side Styling */
+.form-side {
+    flex: 1;
+}
+
+.form-side h2 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #283593;
+}
+
+/* Terms Checkbox Styling */
+.terms-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.terms-group input {
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+}
+
+.terms-group label {
+    font-size: 11px;
+    color: #666;
+    cursor: pointer;
+}
+
+/* Button Styling */
+.register-btn {
+    width: 100%;
+    background-color: #283593; /* Indigo/Blue brand color from mockup */
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 25px; /* Pill shape */
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.register-btn:hover {
+    background-color: #1a237e;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 850px) {
+    .auth-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .illustration-side {
+        width: 100%;
+    }
+    
+    .brand-logo {
+        position: static;
+        margin-bottom: 20px;
+        text-align: left;
+    }
+}
+</style>
+</head>
+<body>
+
+    <main class="auth-page">
+        <div class="auth-container">
+            <div class="illustration-side">
+                <div class="brand-logo">
+                    <img src="pic1.png" alt="Magizh Builders Logo">
+                </div>
+                <div class="image-wrapper">
+                    <img src="pic34 (2).png" alt="House Construction Illustration">
+                </div>
+            </div>
+
+            <div class="form-side">
+                <h2>Sign up</h2>
+                <form>
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" required>
+                    </div>
+
+                    <div class="terms-group">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I have read the Terms of Service</label>
+                    </div>
+
+                   <a href="Home.html"> <button type="submit" class="register-btn">Register</button></a>
+                </form>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Projects</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+   *{
+            margin:0px;
+            padding:0px;
+            box-sizing: border-box;
+        }
+        body{
+           
+            font-family:'sans-serif';
+        }
+        header{
+            background-color: #05496B;
+        }
+        .logo img{
+            width:80px;
+            margin-left: 20px;
+            border-radius: 50px;
+        }
+        nav{
+            text-decoration: none;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            
+        }
+        nav a{
+            text-decoration: none;
+            color: rgb(248, 244, 244);
+            margin-top:30px;
+            font-size: 20px;
+            gap:10px;
+
+        }
+        .btn{
+            color:white;
+            font-size: 20px;
+            margin-top: 30px;
+        }
+/* Hero Section */
+.hero {
+    height: 450px;
+    background: url('pic11.png') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top:0; left:0; width: 100%; height: 100%;
+    background: rgba(109, 156, 243, 0.1); /* Dark overlay */
+}
+
+.overlay {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size:70px;
+    font-weight: 700;
+}
+
+.hero h2 {
+    font-size: 70px;
+    font-weight: 800;
+}
+
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* Project Cards */
+.project-card {
+    background: white;
+    margin-bottom: 40px;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.image-grid {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+}
+
+.main-img {
+    width:200%;
+    flex: 2;
+}
+
+.side-imgs {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Project Info Bar */
+.project-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px 20px 20px;
+}
+
+.details h3 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.details p {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.details i {
+    font-size: 0.8rem;
+    margin-right: 5px;
+}
+
+/* Status Badges */
+.status {
+    padding: 6px 15px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: #e0e0e0;
+    color: #444;
+}
+
+.status.ongoing {
+    color: #2e7d32; /* Green text */
+}
+
+.status.new-launch {
+    color: #2e7d32;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .image-grid {
+        flex-direction: column;
+    }
+    .side-imgs {
+        flex-direction: row;
+    }
+    .hero h1 { font-size: 1.5rem; }
+    .hero h2 { font-size: 1.8rem; }
+}
+</style>
+</head>
+<body>
+    <header>
+        <nav>
+        <div class="logo"><img src="pic1.png" alt="" width="100"> </div>
+        
+            <a href="Home.html">Home</a>
+            <a href="Projects.html">Projects</a>
+            <a href="Career.html">Career</a>
+            <a href="About us.html">About us</a>
+            <a href="Contact us.html">Contact us</a>
+            <div class="btn"><a href="Login.html"> Login</a>/ <a href="Signup.html"> Signup</a></div>
+        </nav>   
+    </header>
+
+    <header class="hero">
+        <div class="overlay">
+            <h1>Our Projects</h1>
+            <h2>Commercial Properties</h2>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="project-card">
+            <div class="image-grid">
+                <div class="main-img">
+                    <img src="pic18.jpg" alt="Perungudi Project Main">
+                </div>
+                <div class="side-imgs">
+                    <img src="pic18(1).jpg" alt="Perungudi View 2">
+                    <img src="pic18(2).jpg" alt="Perungudi View 3">
+                </div>
+            </div>
+            <div class="project-info">
+                <div class="details">
+                    <h3>Perungudi</h3>
+                    <p><i class="fa-solid fa-building"></i> Stilt + 6 Floors &nbsp;&nbsp; 2,00,000 Sq.ft</p>
+                </div>
+                <div class="status ongoing">● Ongoing</div>
+            </div>
+        </section>
+        
+        <section class="project-card">
+            <div class="image-grid">
+                <div class="main-img">
+                    <img src="pic8.jpg" alt="Aadambakkam Project Main">
+                </div>
+                <div class="side-imgs">
+                    <img src="pic8(1).jpg" alt="Aadambakkam View 2">
+                    <img src="pic8(2).png" alt="Aadambakkam View 3">
+                </div>
+            </div>
+            <div class="project-info">
+                <div class="details">
+                    <h3>Aadambakkam</h3>
+                    <p><i class="fa-solid fa-building"></i> Stilt + 10 Floors &nbsp;&nbsp; 1,40,000 Sq.ft</p>
+                </div>
+                <div class="status new-launch">● New Launch</div>
+            </div>
+        </section>
+
+        
+        <section class="project-card">
+            <div class="image-grid">
+                <div class="main-img">
+                    <img src="pic19.jpg" alt="Aadambakkam Project Main">
+                </div>
+                <div class="side-imgs">
+                    <img src="pic19(1).jpg" alt="Aadambakkam View 2">
+                    <img src="pic19(2).jpg" alt="Aadambakkam View 3">
+                </div>
+            </div>
+            <div class="project-info">
+                <div class="details">
+                    <h3>Aadambakkam</h3>
+                    <p><i class="fa-solid fa-building"></i> Stilt + 10 Floors &nbsp;&nbsp; 1,40,000 Sq.ft</p>
+                </div>
+                <div class="status new-launch">●Ongoing</div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

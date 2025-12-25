@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Magizh Builders</title>
+    <style>
+        /* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-page {
+    width: 100%;
+    max-width: 1000px;
+    padding: 20px;
+}
+
+.login-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Illustration Styling */
+.illustration-side {
+    flex: 1.2;
+    position: relative;
+}
+
+.brand-logo {
+    position: absolute;
+    top: -40px;
+    left: 0;
+}
+
+.brand-logo img {
+    height: 40px;
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Form Styling */
+.form-side {
+    flex: 1;
+    padding: 20px;
+}
+
+.form-side h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #000;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #283593;
+}
+
+.form-footer {
+    margin-top: -15px;
+    margin-bottom: 30px;
+}
+
+.forgot-link {
+    font-size: 12px;
+    color: #888;
+    text-decoration: none;
+}
+
+.login-btn {
+    width: 100%;
+    background-color: #283593; /* Brand Indigo/Blue */
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 25px; /* Rounded pill shape from image */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #1a237e;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .illustration-side {
+        width: 80%;
+    }
+    
+    .brand-logo {
+        top: -60px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <main class="login-page">
+        <div class="login-container">
+            <div class="illustration-side">
+                <div class="brand-logo">
+                    <img src="pic1.png" alt="Magizh Builders">
+                </div>
+                <div class="image-container">
+                    <img src="pic34 (1).png" alt="Construction Illustration">
+                </div>
+            </div>
+
+            <div class="form-side">
+                <h2>Login</h2>
+                <form>
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" required>
+                    </div>
+
+                    <div class="form-footer">
+                        <a href="#" class="forgot-link">Forget password?</a>
+                    </div>
+
+                <a href="Home.html"><button type="submit" class="login-btn">Login</button></a> 
+                </form>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Magizh Builders</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+ *{
+            margin:0px;
+            padding:0px;
+            box-sizing: border-box;
+        }
+        body{
+           
+            font-family:'sans-serif';
+        }
+        header{
+            background-color: #05496B;
+        }
+        .logo img{
+            width:80px;
+            margin-left: 20px;
+            border-radius: 50px;
+        }
+        nav{
+            text-decoration: none;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            
+        }
+        nav a{
+            text-decoration: none;
+            color: rgb(248, 244, 244);
+            margin-top:30px;
+            font-size: 20px;
+            gap:10px;
+
+        }
+        .btn{
+            color:white;
+            font-size: 20px;
+            margin-top: 30px;
+        }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* Hero */
+.about-hero {
+    height: 450px;
+    background: url('About.png') center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.hero-overlay h1 {
+    color: white;
+    font-size: 3.5rem;
+    max-width: 600px;
+    padding-right: 50px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Philosophy Section */
+.philosophy { padding: 80px 0; text-align: center; }
+.philosophy h2 { font-size: 2rem; margin-bottom: 15px; }
+.intro-p { color: #666; margin-bottom: 50px; font-size: 0.95rem; }
+
+.mvv-container { display: flex; flex-direction: column; align-items: center; gap: 40px; }
+.mvv-image img { width: 100%; max-width: 500px; border-radius: 8px; }
+
+.mvv-text { text-align: left; width: 100%; }
+.item { margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 20px; }
+.item h3 { font-size: 1.5rem; margin-bottom: 10px; color: #111; }
+.item p { color: #555; line-height: 1.6; font-size: 0.9rem; }
+
+/* Services Grid */
+.services { background-color: #f9f9f9; padding: 80px 0; text-align: center; }
+.services-header h2 { font-size: 2rem; margin-bottom: 10px; }
+.services-header p { font-weight: bold; margin-bottom: 40px; }
+
+.services-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px;
+    background: #222; /* Dark background for the card tray */
+    padding: 30px;
+}
+.service-card { position: relative; overflow: hidden; border-radius: 4px; }
+.service-card img { width: 100%; height: 250px; object-fit: cover; filter: brightness(0.8); }
+.card-label { 
+    position: absolute; bottom: 0; width: 100%; 
+    padding: 15px; color: white; background: rgba(0,0,0,0.6); 
+    font-weight: bold; font-size: 1.1rem;
+}
+
+/* Stats Bar */
+.stats-bar { 
+    background-color: #001f3f; 
+    color: white; 
+    display: flex; 
+    justify-content: space-around; 
+    padding: 30px 10%; 
+    flex-wrap: wrap; 
+}
+.stat { font-size: 0.9rem; margin: 10px; text-align: center; }
+.stat strong { font-size: 1.4rem; display: block; margin-bottom: 5px; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-overlay h1 { font-size: 2rem; padding: 20px; text-align: center; }
+    .stats-bar { flex-direction: column; align-items: center; }
+}
+.footer {
+            background-color: #074c65; /* Dark teal background from the image */
+            color: #ffffff;
+            padding: 50px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        /* Logo Section */
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1.5;
+        }
+
+        .footer-brand img {
+            width: 45px;
+            height: 45px;
+            background: white;
+            border-radius: 50%;
+            padding: 5px;
+        }
+
+        .footer-brand h2 {
+            font-size: 30px;
+            margin: 0;
+            font-weight: 700;
+        }
+
+        /* Columns */
+        .footer-column {
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .footer-column h4 {
+            font-size: 28px;
+            margin-bottom: 25px;
+            font-weight: 700;
+            margin-top: 0;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 15px;
+            font-size: 25px;
+            color: #d1d1d1;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .footer-column ul li:hover {
+            color: #ffffff;
+        }
+
+        /* Contact Section Specifics */
+        .contact-info {
+            flex: 1.5;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+            line-height: 1.4;
+            font-size: 25px;
+            color: #d1d1d1;
+        }
+
+        .icon {
+            font-size: 28px;
+            min-width: 20px;
+        }
+
+        /* Responsive for mobile */
+        @media (max-width: 768px) {
+            .footer {
+                flex-direction: column;
+                gap: 40px;
+                padding: 40px 30px;
+            }
+        }
+</style>
+</head>
+<body>
+    <header>
+        <nav>
+        <div class="logo"><img src="pic1.png" alt="" width="100"> </div>
+        
+           <a href="Home.html">Home</a>
+            <a href="Projects.html">Projects</a>
+            <a href="Career.html">Career</a>
+            <a href="About us.html">About us</a>
+            <a href="Contact us.html">Contact us</a>
+            <div class="btn"><a href="Login.html"> Login</a>/ <a href="Signup.html"> Signup</a></div>
+        </nav>   
+    </header>
+
+    <header class="about-hero">
+        <div class="hero-overlay">
+            
+        </div>
+    </header>
+
+    <section class="philosophy container">
+        <h2>Raising Standard with Every Projects</h2>
+        <p class="intro-p">We build every project on decades of trust, raising the bar high not only in quality but also in how people experience home.</p>
+        
+        <div class="mvv-container">
+            <div class="mvv-image">
+                <img src="pic31.png" alt="Mission Vision Values Blocks">
+            </div>
+            <div class="mvv-text">
+                <div class="item">
+                    <h3>Mission</h3>
+                    <p>To consistently exceed the expectations of our investors, corporate clients, and consumers by delivering longer-lasting, higher-quality construction with a focus on transparency, improved specifications, timely delivery, and unwavering professionalism.</p>
+                </div>
+                <div class="item">
+                    <h3>Vision</h3>
+                    <p>To be a leading real estate developer, setting new benchmarks for top-notch projects and concepts across all markets, propelling the development of contemporary India, while creating outstanding value for our investors and clients.</p>
+                </div>
+                <div class="item">
+                    <h3>Values</h3>
+                    <p>We build residential masterpieces with the same love and detail we would devote to our own homes, emphasizing quality, standardization & attention to detail. Grounded in sound cultural values from the very beginning, we make sure each project is a reflection of the integrity that defines us.</p>
+                </div>
+                <div class="item">
+                    <h3>Passion</h3>
+                    <p>We pour our heart and soul in constructing homes that our customers will love forever. Supported by state-of-the-art research, the most advanced technologies, and flawless materials, we strive to provide homes that inspire warmth, comfort, and enduring luxury.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <div class="services-header">
+                <h2>What We Bring To Life</h2>
+                <p>Magizh Builders is committed to providing its clients with a comprehensive portfolio for all their real-estate need.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="pic32 (1).png" alt="Residential">
+                    <div class="card-label">Residential</div>
+                </div>
+                <div class="service-card">
+                    <img src="pic32 (2).png" alt="Plotted Land">
+                    <div class="card-label">Plotted Land</div>
+                </div>
+                <div class="service-card">
+                    <img src="pic32 (3).png" alt="IT Company">
+                    <div class="card-label">IT Company</div>
+                </div>
+                <div class="service-card">
+                    <img src="pic32 (4).png" alt="Hospitality">
+                    <div class="card-label">Hospitality</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-bar">
+        <div class="stat"><strong>22+</strong> Years of Experience</div>
+        <div class="stat"><strong>1000+</strong> Happy Families</div>
+        <div class="stat"><strong>1 Million +</strong> area developed</div>
+        <div class="stat"><strong>300+</strong> Projects Built</div>
+    </section>
+<footer class="footer">
+        <div class="footer-brand">
+            <img src="pic1.png" alt="Logo">
+            <h2>Magizh Builders</h2>
+        </div>
+
+        <div class="footer-column">
+            <h4>Pricing</h4>
+            <ul>
+                <li>About</li>
+                <li>Add Properties</li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Legal</h4>
+            <ul>
+                <li>Privacy Policy</li>
+                <li>Licence aggrement</li>
+                <li>Terms of use</li>
+                <li>Cookie Policy</li>
+            </ul>
+        </div>
+
+        <div class="footer-column contact-info">
+            <h4>Get In Touch</h4>
+            <div class="contact-item">
+                <span class="icon">📍</span>
+                <span>39, Kodambakkam Road,<br> 
+                      Ethirj Nagar, West mambalam,<br> 
+                      Chennai - 600033, Tamilnadu,<br> 
+                      India.</span>
+            </div>
+            <div class="contact-item">
+                <span class="icon">📞</span>
+                <span>+91 123 456 789</span>
+            </div>
+            <div class="contact-item">
+                <span class="icon">✉️</span>
+                <span>Info@magizhbuilders.com</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
